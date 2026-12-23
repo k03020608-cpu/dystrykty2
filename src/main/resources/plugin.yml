@@ -1,0 +1,16 @@
+name: Dystrykty
+version: '1.0.0'
+main: pl.dystrykty.DystryktyPlugin
+api-version: '26.2'
+description: Dystrykty - gracze tworza grupy, dolaczaja, tag widoczny przy nicku
+
+commands:
+  dystrykt:
+    description: Zarzadzanie dystryktami
+    usage: /dystrykt <stworz|dolacz|opusc|info|lista|zapros|wyrzuc|przekaz|rozwiaz|tryb|kolor|admin>
+    aliases: [dystr]
+
+permissions:
+  dystrykty.admin:
+    description: Komendy admina (/dystrykt admin ...)
+    default: op
