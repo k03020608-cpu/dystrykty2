@@ -1,0 +1,16 @@
+# Domyslna maksymalna liczba graczy w dystrykcie
+# (admin moze zmienic komenda: /dystrykt admin limit <liczba>)
+max-graczy: 5
+
+# Dlugosc nazwy (tagu) dystryktu
+min-dlugosc-nazwy: 2
+max-dlugosc-nazwy: 8
+
+# Gdzie pokazywac tag dystryktu przy nicku
+# czat: dopisuje tag po nicku, nie psujac prefiksow z LuckPerms / pluginow czatu
+czat: true
+# lista graczy (Tab): ustawia "Nick [Tag]". Wylacz, jesli masz plugin do Taba (np. TAB)
+tab: true
+
+# Ile sekund wazne jest zaproszenie
+zaproszenie-sekundy: 60
